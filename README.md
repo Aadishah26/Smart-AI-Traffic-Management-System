@@ -44,7 +44,7 @@ To design and implement a scalable, cost-effective traffic signal system that:
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/your-username/sih-traffic-system.git
+   git clone https://github.com/SAMKIT-CHOPDA/SIH.git
 
 2. Install required Python libraries:
     pip install opencv-python flask numpy
